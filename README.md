@@ -1,2 +1,3 @@
-# prime-devops-toolkit-wpea
-A repository to test GitHub automation for issue management
+# Prime Devops Toolkit Wpea
+
+A repository to test GitHub automation for issue management.
